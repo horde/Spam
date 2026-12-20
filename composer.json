@@ -1,5 +1,4 @@
 {
-    "minimum-stability": "dev",
     "name": "horde/spam",
     "description": "Spam reporting library",
     "type": "library",
@@ -12,27 +11,36 @@
             "role": "lead"
         }
     ],
-    "time": "2021-03-13",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com/"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
         "php": "^7.4 || ^8",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
-        "horde/support": "^3 || dev-FRAMEWORK_6_0"
+        "horde/exception": "^3",
+        "horde/support": "^3"
     },
+    "require-dev": {},
     "suggest": {
-        "horde/log": "^3 || dev-FRAMEWORK_6_0",
-        "horde/mail": "^3 || dev-FRAMEWORK_6_0",
-        "horde/mime": "^3 || dev-FRAMEWORK_6_0",
-        "horde/translation": "^3 || dev-FRAMEWORK_6_0"
+        "horde/log": "^3",
+        "horde/mail": "^3",
+        "horde/mime": "^3",
+        "horde/translation": "^3"
     },
     "autoload": {
         "psr-0": {
             "Horde_Spam": "lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Horde\\Spam\\Test\\": "test/"
+        }
+    },
+    "config": {
+        "allow-plugins": {}
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
